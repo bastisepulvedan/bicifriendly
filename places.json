@@ -484,5 +484,17 @@
 "name": "Dulchi · Café, galletas y tú",
 "type": "cafe",
 "comuna": "Providencia"
+},
+{
+"id": "patonejo-hamburgo",
+"name": "Patonejo · sede Hamburgo",
+"type": "cafe",
+"comuna": "Ñuñoa"
+},
+{
+"id": "cafedelas2",
+"name": "Café de las 2",
+"type": "cafe",
+"comuna": "Ñuñoa"
 }
 ]

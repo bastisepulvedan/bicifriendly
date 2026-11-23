@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-DFUSUeFlS1SmyvpIH6sJL6z8Si2jtmoAiXSZnq5NI+w=' 'sha256-ZihqMhGbrpeK3jT+oJo4pJA6V5+y7evfwghwgIqKgt0=' 'sha256-8onXabuyOdBzV2GffMql6m4q/SwVEgOVol8D0GrFsl4=' https://js.sentry-cdn.com https://browser.sentry-cdn.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://server.arcgisonline.com; connect-src 'self' https://docs.google.com https://*.googleusercontent.com https://script.google.com https://script.googleusercontent.com https://*.sentry.io; object-src 'none'; base-uri 'none'; frame-src 'none'; worker-src 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-DFUSUeFlS1SmyvpIH6sJL6z8Si2jtmoAiXSZnq5NI+w=' 'sha256-ZihqMhGbrpeK3jT+oJo4pJA6V5+y7evfwghwgIqKgt0=' 'sha256-mENZHr9CSRNYjwziaDrROObZRt/sLwBZctO2X62Cy8Y=' https://js.sentry-cdn.com https://browser.sentry-cdn.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://server.arcgisonline.com; connect-src 'self' https://docs.google.com https://*.googleusercontent.com https://script.google.com https://script.googleusercontent.com https://*.sentry.io; object-src 'none'; base-uri 'none'; frame-src 'none'; worker-src 'none'; form-action 'none'">
 
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -1312,7 +1312,7 @@ a.tile.ask:hover { border-color: var(--orange); }
     sentryLoader: '',
     resumenCsvUrl: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQ823TUdTnMg3SfHlbfbfj24a5ddb7O7fVnBwAI_kXX3pH8DmsdruKe59ffPdnPg3JJshsmX8lt5B0Y/pub?gid=400784065&single=true&output=csv'
   };
-  var BUILD = '20261123.0145';
+  var BUILD = '20261123.1954';
 
   // ---------- Errores: reporte central ----------
   // Todo error pasa por report(): consola, Sentry (si está configurado) y el registro anónimo.
@@ -1441,7 +1441,7 @@ a.tile.ask:hover { border-color: var(--orange); }
     {"id":"scl-ciao-fiorentina","name":"Ciao Fiorentina","type":"cafe","address":"Av. Pocuro 3015","comuna":"Providencia","lat":-33.43142,"lng":-70.5881,"bicis":"Bici friendly","src":"Santiago Coffee Lovers 2026"},
     {"id":"scl-casa-dagostino","name":"Casa D’Agostino","type":"cafe","address":"Pedro de Valdivia Norte 0653","comuna":"Providencia","lat":-33.41565,"lng":-70.61707,"bicis":"Bici friendly","src":"Santiago Coffee Lovers 2026"},
     {"id":"scl-central-brew","name":"Central Brew","type":"cafe","address":"Los Talaveras 45 L.3","comuna":"Ñuñoa","lat":-33.45556,"lng":-70.5909,"bicis":"Bici friendly","src":"Santiago Coffee Lovers 2026"},
-    {"id":"scl-nodo-cafe","name":"Nodo Café","type":"cafe","address":"Exequiel Fernández 175","comuna":"Ñuñoa","lat":-33.45614,"lng":-70.59982,"bicis":"Bici friendly","src":"Santiago Coffee Lovers 2026"},
+    {"id":"scl-nodo-cafe","name":"Nodo Café","type":"cafe","address":"Exequiel Fernández 175","comuna":"Ñuñoa","lat":-33.4561235,"lng":-70.5998497,"exact":true,"bicis":"Terraza a la calle para dejar las bicis; te dejan entrar con la bici","extra":"Abren temprano los fines de semana. Café 10/10 y crumble cookies","src":"Santiago Coffee Lovers 2026; Formulario BiciFriendly nov 2026"},
     {"id":"scl-norai","name":"Norai","type":"cafe","address":"Fidel Oteiza 1913","comuna":"Providencia","lat":-33.42607,"lng":-70.61313,"bicis":"Bici friendly","src":"Santiago Coffee Lovers 2026"},
     {"id":"scl-cafe-prensa","name":"Café Prensa","type":"cafe","address":"Triana 847","comuna":"Providencia","lat":-33.43315,"lng":-70.62487,"bicis":"Bici friendly","src":"Santiago Coffee Lovers 2026"},
     {"id":"scl-draga-coffee-co-roman-diaz","name":"Draga Coffee Co. · Román Díaz","type":"cafe","address":"Román Díaz 56","comuna":"Providencia","lat":-33.43088,"lng":-70.62225,"bicis":"Bici friendly","src":"Santiago Coffee Lovers 2026"},
@@ -1499,7 +1499,9 @@ a.tile.ask:hover { border-color: var(--orange); }
     {"id": "soulsurf", "zona": "valpo", "aviso": "internet", "name": "Soul Surf", "type": "restaurant", "address": "Av. Borgoño 24790", "comuna": "Concón", "lat": -32.9206833, "lng": -71.5133262, "exact": true, "ruta": "Sobre la ruta costera Viña–Concón", "src": "Recomendado por ciclistas en Komoot"},
     {"id": "energia", "zona": "serena", "aviso": "internet", "name": "Café Energía", "type": "cafe", "address": "Av. Balmaceda 487", "comuna": "La Serena", "lat": -29.902917, "lng": -71.2500315, "exact": true, "extra": "Punto de encuentro de ciclistas locales en la tarde", "src": "Consejo de ciclista en Komoot, 2022"},
     {"id": "fabbrica", "zona": "conce", "aviso": "internet", "name": "Fabbrica", "type": "cafe", "address": "Bureo Oriente 2300, local 1", "comuna": "San Pedro de la Paz", "lat": -36.8570938, "lng": -73.0957522, "exact": true, "ruta": "Destino de una ruta en bici desde Concepción", "src": "Ruta de ciclista en Komoot, 2026"},
-    {"id": "dulchi", "name": "Dulchi · Café, galletas y tú", "type": "cafe", "address": "Av. Los Leones 2769, local 3a", "comuna": "Providencia", "lat": -33.4444422, "lng": -70.5997046, "exact": true, "descuento": "Galleta de regalo con tu café si llegas en bici", "extra": "Café de especialidad y galletas. Local chico con mesitas afuera", "src": "Comunidad IG nov 2026"}
+    {"id": "dulchi", "name": "Dulchi · Café, galletas y tú", "type": "cafe", "address": "Av. Los Leones 2769, local 3a", "comuna": "Providencia", "lat": -33.4444422, "lng": -70.5997046, "exact": true, "descuento": "Galleta de regalo con tu café si llegas en bici", "extra": "Café de especialidad y galletas. Local chico con mesitas afuera", "src": "Comunidad IG nov 2026"},
+    {"id": "patonejo-hamburgo", "name": "Patonejo · sede Hamburgo", "type": "cafe", "address": "Hamburgo 1818", "comuna": "Ñuñoa", "lat": -33.4380593, "lng": -70.5782148, "exact": true, "bicis": "Patio interior en la terraza para dejar las bicis; te dejan entrar con la bici", "extra": "Café de especialidad y bollería de otro nivel", "src": "Formulario BiciFriendly nov 2026"},
+    {"id": "cafedelas2", "name": "Café de las 2", "type": "cafe", "address": "Dublé Almeyda 1879", "comuna": "Ñuñoa", "lat": -33.4551799, "lng": -70.6117701, "exact": true, "bicis": "Bicicletero o lugar seguro: terrazas adelante y atrás, dentro de una casa; te dejan entrar con la bici", "ciclovia": "junto al local", "extra": "Rellenan botellas de agua. Muy rico el té chai", "src": "Formulario BiciFriendly nov 2026"}
   ];
 
 
