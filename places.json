@@ -478,5 +478,11 @@
 "name": "Fabbrica",
 "type": "cafe",
 "comuna": "San Pedro de la Paz"
+},
+{
+"id": "dulchi",
+"name": "Dulchi · Café, galletas y tú",
+"type": "cafe",
+"comuna": "Providencia"
 }
 ]

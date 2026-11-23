@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-DFUSUeFlS1SmyvpIH6sJL6z8Si2jtmoAiXSZnq5NI+w=' 'sha256-ZihqMhGbrpeK3jT+oJo4pJA6V5+y7evfwghwgIqKgt0=' 'sha256-37lObJ3RggXMlfgrdY+nDfIk0C5uQYqjK3sdTw1nGuI=' https://js.sentry-cdn.com https://browser.sentry-cdn.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://server.arcgisonline.com; connect-src 'self' https://docs.google.com https://*.googleusercontent.com https://script.google.com https://script.googleusercontent.com https://*.sentry.io; object-src 'none'; base-uri 'none'; frame-src 'none'; worker-src 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-DFUSUeFlS1SmyvpIH6sJL6z8Si2jtmoAiXSZnq5NI+w=' 'sha256-ZihqMhGbrpeK3jT+oJo4pJA6V5+y7evfwghwgIqKgt0=' 'sha256-8onXabuyOdBzV2GffMql6m4q/SwVEgOVol8D0GrFsl4=' https://js.sentry-cdn.com https://browser.sentry-cdn.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://server.arcgisonline.com; connect-src 'self' https://docs.google.com https://*.googleusercontent.com https://script.google.com https://script.googleusercontent.com https://*.sentry.io; object-src 'none'; base-uri 'none'; frame-src 'none'; worker-src 'none'; form-action 'none'">
 
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -1312,7 +1312,7 @@ a.tile.ask:hover { border-color: var(--orange); }
     sentryLoader: '',
     resumenCsvUrl: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQ823TUdTnMg3SfHlbfbfj24a5ddb7O7fVnBwAI_kXX3pH8DmsdruKe59ffPdnPg3JJshsmX8lt5B0Y/pub?gid=400784065&single=true&output=csv'
   };
-  var BUILD = '20261119.1518';
+  var BUILD = '20261123.0145';
 
   // ---------- Errores: reporte central ----------
   // Todo error pasa por report(): consola, Sentry (si está configurado) y el registro anónimo.
@@ -1498,7 +1498,8 @@ a.tile.ask:hover { border-color: var(--orange); }
     {"id": "cafepintor", "zona": "valpo", "aviso": "internet", "name": "Café del Pintor", "type": "restaurant", "address": "Urriola 652, Cerro Alegre", "comuna": "Valparaíso", "lat": -33.0430272, "lng": -71.6282761, "exact": true, "extra": "Menú de almuerzo de 3 tiempos", "src": "Consejo de ciclista en Komoot, 2022"},
     {"id": "soulsurf", "zona": "valpo", "aviso": "internet", "name": "Soul Surf", "type": "restaurant", "address": "Av. Borgoño 24790", "comuna": "Concón", "lat": -32.9206833, "lng": -71.5133262, "exact": true, "ruta": "Sobre la ruta costera Viña–Concón", "src": "Recomendado por ciclistas en Komoot"},
     {"id": "energia", "zona": "serena", "aviso": "internet", "name": "Café Energía", "type": "cafe", "address": "Av. Balmaceda 487", "comuna": "La Serena", "lat": -29.902917, "lng": -71.2500315, "exact": true, "extra": "Punto de encuentro de ciclistas locales en la tarde", "src": "Consejo de ciclista en Komoot, 2022"},
-    {"id": "fabbrica", "zona": "conce", "aviso": "internet", "name": "Fabbrica", "type": "cafe", "address": "Bureo Oriente 2300, local 1", "comuna": "San Pedro de la Paz", "lat": -36.8570938, "lng": -73.0957522, "exact": true, "ruta": "Destino de una ruta en bici desde Concepción", "src": "Ruta de ciclista en Komoot, 2026"}
+    {"id": "fabbrica", "zona": "conce", "aviso": "internet", "name": "Fabbrica", "type": "cafe", "address": "Bureo Oriente 2300, local 1", "comuna": "San Pedro de la Paz", "lat": -36.8570938, "lng": -73.0957522, "exact": true, "ruta": "Destino de una ruta en bici desde Concepción", "src": "Ruta de ciclista en Komoot, 2026"},
+    {"id": "dulchi", "name": "Dulchi · Café, galletas y tú", "type": "cafe", "address": "Av. Los Leones 2769, local 3a", "comuna": "Providencia", "lat": -33.4444422, "lng": -70.5997046, "exact": true, "descuento": "Galleta de regalo con tu café si llegas en bici", "extra": "Café de especialidad y galletas. Local chico con mesitas afuera", "src": "Comunidad IG nov 2026"}
   ];
 
 
@@ -1593,7 +1594,7 @@ a.tile.ask:hover { border-color: var(--orange); }
   }
   function perkLine(p) {
     var t = [];
-    if (p.descuento) t.push(p.descuento + ' a ciclistas');
+    if (p.descuento) t.push(/%/.test(p.descuento) ? p.descuento + ' a ciclistas' : p.descuento);
     if (p.bicis) t.push(p.bicis);
     if (p.bicipub) t.push(p.bicipub);
     if (p.taller) t.push('Taller mecánico');
@@ -1738,7 +1739,7 @@ a.tile.ask:hover { border-color: var(--orange); }
                                              : starsHtml(0) + '<span>Aún sin valoraciones</span>') +
                (ru && !VOTE_URL ? '<a data-ev="valorar" data-id="' + p.id + '" href="' + ru + '" target="_blank" rel="noopener">★ Valorar</a>' : '') + '</div>';
     var tiles = [];
-    var perk = p.descuento ? '<div class="fx-perk">' + esc(p.descuento) + ' de descuento si llegas en bici</div>' : '';
+    var perk = p.descuento ? '<div class="fx-perk">' + esc(p.descuento) + (/%/.test(p.descuento) ? ' de descuento' : '') + ' si llegas en bici</div>' : '';
     if (p.bicis) tiles.push('<div class="tile">' + (bikeOk(p) ? ico('i-park') : '') + '<span class="txt">' + esc(p.bicis) + '</span></div>');
     if (p.bicipub) tiles.push('<div class="tile">' + ico('i-park') + '<span class="txt">' + esc(p.bicipub) + '</span><small class="tsub">Municipal, según OpenStreetMap</small></div>');
     if (p.taller) tiles.push('<div class="tile">' + ico('i-wrench') + '<span class="txt">Taller mecánico</span></div>');
