@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-DFUSUeFlS1SmyvpIH6sJL6z8Si2jtmoAiXSZnq5NI+w=' 'sha256-ZihqMhGbrpeK3jT+oJo4pJA6V5+y7evfwghwgIqKgt0=' 'sha256-4eOMwImDosSzdKaUncapblyAXdhgaSuB6BGLPVYAnWk=' https://js.sentry-cdn.com https://browser.sentry-cdn.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://server.arcgisonline.com; connect-src 'self' https://docs.google.com https://*.googleusercontent.com https://script.google.com https://script.googleusercontent.com https://*.sentry.io; object-src 'none'; base-uri 'none'; frame-src 'none'; worker-src 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-DFUSUeFlS1SmyvpIH6sJL6z8Si2jtmoAiXSZnq5NI+w=' 'sha256-ZihqMhGbrpeK3jT+oJo4pJA6V5+y7evfwghwgIqKgt0=' 'sha256-O+gCA1q6oolTxNmpQbN+ugWJliHbUwUMmfrRWmdOsB0=' https://js.sentry-cdn.com https://browser.sentry-cdn.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://server.arcgisonline.com; connect-src 'self' https://docs.google.com https://*.googleusercontent.com https://script.google.com https://script.googleusercontent.com https://*.sentry.io; object-src 'none'; base-uri 'none'; frame-src 'none'; worker-src 'none'; form-action 'none'">
 
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -1312,7 +1312,7 @@ a.tile.ask:hover { border-color: var(--orange); }
     sentryLoader: '',
     resumenCsvUrl: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQ823TUdTnMg3SfHlbfbfj24a5ddb7O7fVnBwAI_kXX3pH8DmsdruKe59ffPdnPg3JJshsmX8lt5B0Y/pub?gid=400784065&single=true&output=csv'
   };
-  var BUILD = '20261127.2139';
+  var BUILD = '20261127.2143';
 
   // ---------- Errores: reporte central ----------
   // Todo error pasa por report(): consola, Sentry (si está configurado) y el registro anónimo.
@@ -1503,7 +1503,8 @@ a.tile.ask:hover { border-color: var(--orange); }
     {"id": "dulchi", "name": "Dulchi · Café, galletas y tú", "type": "cafe", "address": "Av. Los Leones 2769, local 3a", "comuna": "Providencia", "lat": -33.4444422, "lng": -70.5997046, "exact": true, "descuento": "Galleta de regalo con tu café si llegas en bici", "extra": "Café de especialidad y galletas. Local chico con mesitas afuera", "src": "Comunidad IG nov 2026"},
     {"id": "patonejo-hamburgo", "name": "Patonejo · sede Hamburgo", "type": "cafe", "address": "Hamburgo 1818", "comuna": "Ñuñoa", "lat": -33.4380593, "lng": -70.5782148, "exact": true, "bicis": "Patio interior en la terraza para dejar las bicis; te dejan entrar con la bici", "extra": "Café de especialidad y bollería de otro nivel", "src": "Formulario BiciFriendly nov 2026"},
     {"id": "cafedelas2", "name": "Café de las 2", "type": "cafe", "address": "Dublé Almeyda 1879", "comuna": "Ñuñoa", "lat": -33.4551799, "lng": -70.6117701, "exact": true, "bicis": "Bicicletero o lugar seguro: terrazas adelante y atrás, dentro de una casa; te dejan entrar con la bici", "ciclovia": "junto al local", "extra": "Rellenan botellas de agua. Muy rico el té chai", "src": "Formulario BiciFriendly nov 2026"},
-    {"id": "precolombino", "name": "Museo Chileno de Arte Precolombino", "type": "cultura", "address": "Bandera 361", "comuna": "Santiago", "lat": -33.4388407, "lng": -70.6523513, "exact": true, "bicis": "Bicicletero o lugar seguro para dejar la bici", "extra": "Horario informado por el museo: lunes a domingo de 9 a 18 h. Tiene café y tienda", "src": "Formulario BiciFriendly nov 2026 (equipo del museo)"}
+    {"id": "precolombino", "name": "Museo Chileno de Arte Precolombino", "type": "cultura", "address": "Bandera 361", "comuna": "Santiago", "lat": -33.4388407, "lng": -70.6523513, "exact": true, "bicis": "Bicicletero o lugar seguro para dejar la bici", "extra": "Horario informado por el museo: lunes a domingo de 9 a 18 h. Tiene café y tienda", "src": "Formulario BiciFriendly nov 2026 (equipo del museo)"},
+    {"id": "mallindependencia", "name": "Mall Barrio Independencia", "type": "punto", "address": "Av. Independencia 565", "comuna": "Independencia", "lat": -33.4246548, "lng": -70.6544053, "exact": true, "bicis": "Estacionamiento cerrado solo para bicicletas, con guardia gratis; te inscribes al llegar", "extra": "Queda adentro del mall, con guardia vigilando", "src": "Comunidad IG nov 2026"}
   ];
 
 

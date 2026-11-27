@@ -502,5 +502,11 @@
 "name": "Museo Chileno de Arte Precolombino",
 "type": "cultura",
 "comuna": "Santiago"
+},
+{
+"id": "mallindependencia",
+"name": "Mall Barrio Independencia",
+"type": "punto",
+"comuna": "Independencia"
 }
 ]
