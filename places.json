@@ -496,5 +496,11 @@
 "name": "Café de las 2",
 "type": "cafe",
 "comuna": "Ñuñoa"
+},
+{
+"id": "precolombino",
+"name": "Museo Chileno de Arte Precolombino",
+"type": "cultura",
+"comuna": "Santiago"
 }
 ]
