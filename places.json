@@ -508,5 +508,11 @@
 "name": "Mall Barrio Independencia",
 "type": "punto",
 "comuna": "Independencia"
+},
+{
+"id": "g411",
+"name": "Cafetería G411 Pirque",
+"type": "cafe",
+"comuna": "Pirque"
 }
 ]
